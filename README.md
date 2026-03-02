@@ -121,7 +121,7 @@ pytest -v
 ### Clone the repository
 
 ```bash
-git clone https://github.com/swhamdani/BENSAM-Framework.git
+git clone https://github.com/MeAkash77/Automated-Network-System-Test-Traffic-Validation-Framework.git
 cd BENSAM-Framework
 ```
 
